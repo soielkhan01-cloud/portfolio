@@ -214,23 +214,24 @@ footer {
 
 /* ABOUT BUTTONS */
 .about-buttons {
-  text-align: left;
-  margin-top: 20px;
-   padding-right: 400px;
- 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin: 30px auto 0;
+  padding: 0;
 }
 
 .about-buttons button {
-  margin: 8px;
-  padding: 10px 20px;
+  margin: 0;
+  padding: 10px 18px;
+  min-width: 120px;
   border: none;
   border-radius: 20px;
   background: #1e293b;
   color: #e2e8f0;
   cursor: pointer;
   transition: 0.3s;
-
-  
 }
 
 /* HOVER EFFECT */
@@ -301,12 +302,6 @@ display:block;
 
 
 
-.about-buttons{
-margin-top:52px;
-margin-left: 500px;
-display:flex;
-gap:30px;
-}
 
 .tab-btn{
 padding:10px 20px;
@@ -360,11 +355,18 @@ gap:15px;
 }
 
 .contact-form input,
-.contact-form textarea{
-padding:10px;
-border:1px solid #ccc;
-border-radius:5px;
-font-size:16px;
+.contact-form textarea {
+  padding: 12px;
+  width: 100%;
+  max-width: 100%;
+  min-height: 44px;
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
 }
 
 .contact-form button{
